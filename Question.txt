@@ -1,0 +1,60 @@
+1/What is the capital of Vietnam?/Hai Phong/Hue/Hanoi/Da Nang
+2/What is the longest river in Vietnam?/Da River/Mekong River/Red River/Thu Bon River
+3/What does the Earth orbit around?/Moon/Mars/Sun/Venus
+4/Which is not a primary color?/Red/Green/Blue/Purple
+5/What is the official language of Vietnam?/Chinese/English/Vietnamese/French
+6/Which animal says “woof woof”?/Cat/Chicken/Dog/Duck
+7/Which country has the largest population?/India/USA/China/Russia
+8/Which is the hottest season?/Spring/Summer/Autumn/Winter
+9/Which planet is closest to the Sun?/Mars/Venus/Mercury/Jupiter
+10/Which of the following is a mammal?/Whale/Penguin/Crocodile/Snake
+11/What unit is used to measure volume?/Meter/Square meter/Liter/Cubic meter
+12/What is the largest continent?/Europe/Africa/Asia/America
+13/Who wrote “The Tale of Kieu”?/Nguyen Du/Nguyen Trai/Nguyen Dinh Chieu/Ho Xuan Huong
+14/What is two plus two?/2/3/4/5
+15/When did the Common Era begin?/0/1/100/1000
+16/When is Vietnam’s National Day?/1-5/2-9/3-2/30-4
+17/Which plant has thorns?/Eucalyptus/Mango/Cactus/Orange
+18/What is the largest fish?/Shark/Blue whale/Tuna/Carp
+19/Which language is not based on the Latin script?/English/Vietnamese/Japanese/French
+20/Which place is not in Central Vietnam?/Da Nang/Nha Trang/Can Tho/Hue
+21/Which river divides Vietnam into two regions?/Red River/Gianh River/Tien River/Ca River
+22/Which zodiac sign is the lion?/Aries/Leo/Gemini/Capricorn
+23/How many years are there in a century?/10/50/100/1000
+24/Which is the largest planet?/Mars/Saturn/Jupiter/Venus
+25/Which letter comes first in the Vietnamese alphabet?/B/A/Ă/Â
+26/Who invented the electric light bulb?/Einstein/Newton/Edison/Pasteur
+27/What is the currency of Japan?/Yuan/Yen/Dong/Baht
+28/Which is the largest lake in Vietnam?/Hoan Kiem Lake/Ba Be Lake/Tri An Lake/West Lake
+29/What is considered the king of sports?/Badminton/Football/Volleyball/Basketball
+30/What makes seawater salty?/Sugar/Salt/Lead/Silver
+31/Which continent is Vietnam in?/Africa/America/Asia/Europe
+32/What does a map show?/Human shape/Planet/Geographic location/Weather
+33/What color is Vietnam’s national flag?/Green red/Yellow red/Red with yellow star/White red
+34/What shape is the Earth?/Square/Round/Oval/Rectangle
+35/Which is the highest mountain in the world?/Fansipan/Everest/Fuji/Kilimanjaro
+36/Which city is not in Northern Vietnam?/Hanoi/Hai Phong/Hue/Bac Ninh
+37/What is the largest ocean in the world?/East Sea/Mediterranean Sea/Pacific Ocean/Indian Ocean
+38/What is the first negative integer after -1?/-2/0/1/-10
+39/Which programming language is the most popular?/Java/Python/C++/Pascal
+40/Which is the largest plateau in Vietnam?/Lam Vien/Dong Van/Moc Chau/Central Highlands
+41/Which food is made from rice?/Vermicelli/Bread/Noodles/Pho
+42/When did Vietnam gain independence?/1945/1975/1954/1930
+43/Which dish is not part of Vietnamese cuisine?/Pho/Banh xeo/Taco/Bun bo
+44/What is the main component of air?/Oxygen/CO2/Nitrogen/H2O
+45/What is the Mekong Delta famous for?/Sea/Mountains/Waterways/Highlands
+46/Which month does spring start in?/1/3/5/12
+47/What does “Han-Viet characters” mean?/Korean/Japanese/Chinese/Ancient script
+48/Which is the oldest university in Vietnam?/Bach Khoa/National University/Temple of Literature/Medical University
+49/Which animal can fly?/Mouse/Snake/Fish/Bird
+50/Who is the author of “Old Man Hac”?/Nam Cao/Ngo Tat To/Nguyen Cong Hoan/To Hoai
+51/What was the predecessor of the Communist Party of Vietnam?/Tan Viet/Vietnamese Nationalist Party/Indochinese Communist/Youth Revolutionary League
+52/Which year was the education reform decree issued?/1945/1950/1953/1946
+53/What is the unit of electric power?/Ampere/Volt/Watts/Ohm
+54/Which plant is most famous in Northern Vietnam?/Rubber/Coconut/Rice/Sugarcane
+55/What kind of animal is a cat?/Reptile/Mammal/Amphibian/Insect
+56/Which fruit has the most vitamin C?/Carrot/Orange/Apple/Cabbage
+57/What is the symbol of peace?/Flying bird/Three-leaf branch/White dove/White flag
+58/What is another name for the Mekong River?/Tien River/Hau River/Mekong River/Lo River
+59/Which color symbolizes hope?/Red/Green/Yellow/Black
+60/Which number is divisible by 3?/11/14/18/25
